@@ -8,7 +8,7 @@ function Footer() {
 
   return (
     <div className="footer">
-      <a href="https://www.twitter.com/Thegr8joshua">
+      <a href="https://x.com/j0shuaedo">
         <img className="twitter-icon" src={twitterIcon} alt="twitter-icon" />
       </a>
       <a href="https://www.facebook.com/joshua.edo.587">
